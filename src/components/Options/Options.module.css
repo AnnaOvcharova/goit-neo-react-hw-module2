@@ -1,0 +1,18 @@
+.container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.button {
+  padding: 6px 12px;
+  font-size: 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  background-color: #efefef;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #e0e0e0;
+}
